@@ -4,6 +4,8 @@ Application mobile installable (PWA), utilisable **hors connexion**, pour saisir
 
 Une seule personne saisit, sur un seul téléphone. Toutes les données restent **sur l’appareil** (stockage local du navigateur, IndexedDB) : rien n’est envoyé sur internet.
 
+**Adresse de l’application :** https://pogusel2011-pixel.github.io/registre-ag-nant/
+
 > Outil d’aide à la tenue du registre. Il ne remplace pas la vérification juridique : voir la section « Points juridiques à faire valider ».
 
 ---
