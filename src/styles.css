@@ -24,11 +24,11 @@
   --rule-2: #e2ddd0;
   --ink: #1a1d24;
   --ink-2: #5a5e66;
-  --blue: #2f65a7;
-  --blue-l: #e3ecf7;
-  --blue-l2: #eaf1fa;
-  --blue-b: #c7d8ee;
-  --blue-t: #24466f;
+  --blue: #2e5a6b;   /* bleu pétrole du logo */
+  --blue-l: #e1edef;
+  --blue-l2: #ebf3f4;
+  --blue-b: #bcd7dc;
+  --blue-t: #1e4350;
   --pour: #2f6b4f;
   --pour-bg: #dceadf;
   --contre: #a23b2a;
@@ -117,7 +117,7 @@ p { margin: 0; }
 }
 .btn:hover:not(:disabled) { border-color: var(--blue-b); background: var(--blue-l2); }
 .btn.primary { background: var(--blue); border-color: var(--blue); color: #fff; }
-.btn.primary:hover:not(:disabled) { background: #285a96; border-color: #285a96; }
+.btn.primary:hover:not(:disabled) { background: #244b59; border-color: #244b59; }
 .btn.danger { color: var(--contre); border-color: #e3c3bb; }
 .btn.block { width: 100%; }
 .btn:disabled { opacity: 0.5; }
